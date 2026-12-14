@@ -1,0 +1,20 @@
+Ananya Rao (FICTIONAL SAMPLE)
+Email: ananya.rao@example.com | Phone: +91 98450 12345 | linkedin.com/in/ananya-sample
+Location: Bengaluru
+
+Summary:
+Data analyst with 4 years of experience in healthcare analytics. She builds Power BI dashboards and Python/SQL data pipelines that help hospital teams reduce wait times.
+
+Experience:
+Senior Data Analyst, CarePlus Hospitals, 2022 - Present
+- Built Power BI dashboards for bed occupancy and readmissions used by 40+ clinicians
+- Wrote SQL and Python (Pandas) ETL pipelines from EHR exports, cutting report time by 70%
+- Ran A/B tests on a new triage process; reduced ER wait time by 18%
+Data Analyst, MedInsights, 2020 - 2022
+- Statistical analysis of patient-flow data in Excel and Python
+- Presented monthly findings to stakeholders and clinical leadership
+
+Education:
+B.Sc. Statistics, Christ University
+
+Skills: Python, Pandas, SQL, Excel, Power BI, Statistics, scikit-learn, Git, Agile

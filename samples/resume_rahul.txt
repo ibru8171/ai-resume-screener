@@ -1,0 +1,18 @@
+Rahul Verma (FICTIONAL SAMPLE)
+rahul.v@example.com | 555-310-2299
+Gender: Male | Age: 29
+
+Profile:
+Software engineer with 5 years of experience building web applications. He has worked with React, Node.js and REST APIs on AWS.
+
+Experience:
+Full Stack Developer, ShopNow, 2021 - Present
+- Built React and TypeScript front-ends and Node.js REST APIs
+- Set up Docker and CI/CD pipelines with GitHub Actions
+Software Engineer, WebWorks, 2019 - 2021
+- Wrote SQL queries for MySQL databases and internal reporting in Excel
+
+Education:
+B.Tech Computer Science
+
+Skills: JavaScript, TypeScript, React, Node.js, SQL, Docker, AWS, Git

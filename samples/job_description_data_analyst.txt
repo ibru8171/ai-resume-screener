@@ -1,0 +1,24 @@
+Job Title: Data Analyst (Healthcare Analytics)
+Location: Bengaluru / Hybrid
+
+About the role:
+We are looking for a Data Analyst to turn hospital operations and patient-flow data into insights for clinical and management teams.
+
+Responsibilities:
+- Build and maintain dashboards in Power BI or Tableau for bed occupancy, wait times and readmissions
+- Write efficient SQL queries and Python scripts (Pandas) to clean and analyse data
+- Run statistical analyses and A/B tests on process changes
+- Build ETL data pipelines from EMR/EHR exports
+- Present findings to stakeholders and clinical leadership
+
+Requirements:
+- 3+ years of experience in data analysis
+- Strong SQL, Python, Excel and Statistics
+- Experience with Power BI or Tableau
+- Excellent communication and stakeholder management
+- Bachelor's degree in a quantitative field
+
+Nice to have:
+- Machine learning experience (scikit-learn)
+- Exposure to healthcare data (EMR/EHR)
+- Git, Agile/Scrum
