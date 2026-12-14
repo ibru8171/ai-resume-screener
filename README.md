@@ -2,7 +2,9 @@
 
 > Ranks candidates against a job description with transparent scoring, blind screening, and AI-written strengths, gaps and interview questions.
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![tests](https://github.com/ibru8171/ai-resume-screener/actions/workflows/tests.yml/badge.svg)](https://github.com/ibru8171/ai-resume-screener/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+![🧑‍💼 AI Resume Screener screenshot](docs/screenshot.png)
 
 ## The problem it solves
 
